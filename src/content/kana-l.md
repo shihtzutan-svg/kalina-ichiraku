@@ -56,11 +56,11 @@ Kana-Lを見るまで願いは忘れているくらいが、ちょうど良い�
 
 ---
 
-Kana-Lは1体 <strong>5,600円</strong>（送料別）、BASEショップにて販売中！<br>
-イベント出店時にも販売しています♪
+Kana-Lは1体 <strong>5,600円</strong>（送料別）、STORESショップにて販売中！<br>
+（現在、受注生産でのご対応となります）
 
 <div class="action-buttons-container">
-  <a href="https://kalinart.base.shop" target="_blank" rel="noopener noreferrer" class="btn-action btn-apply">
+  <a href="https://asukarte.stores.jp/" target="_blank" rel="noopener noreferrer" class="btn-action btn-apply">
     <span>Kana-Lをお迎えする</span>
   </a>
 </div>
@@ -124,7 +124,7 @@ A：はい、出来ます。
 
 
 <div class="action-buttons-container">
-  <a href="https://kalinart.base.shop" target="_blank" rel="noopener noreferrer" class="btn-action btn-apply">
+  <a href="https://asukarte.stores.jp/" target="_blank" rel="noopener noreferrer" class="btn-action btn-apply">
     <span>Kana-Lをお迎えする</span>
   </a>
 </div>
